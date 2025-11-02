@@ -1,0 +1,77 @@
+.uploadImage {
+    /* border: 1px solid #bfa181; */
+    margin: 2% auto;
+    padding: 2%;
+    color: #bfa181;
+}
+
+.uploadImage h1 {
+    font-size: 60px;
+}
+
+.uploadImage input {
+    /* border: 1px solid #bfa181; */
+    width: 30%;
+    margin: 2% 35%;
+    font-size: 17px;
+}
+
+.uploadImage button {
+    width: 10%;
+    height: 120px;
+    margin: 2% 45%;
+    background-color: rgb(12, 25, 37);
+    color: #bfa181;
+    border: 1px solid #bfa181;
+    border-radius: 10px;
+}
+
+.getImage .images {
+    border: 1px solid #bfa181;
+    display: flex;
+    margin: 2% auto;
+    width: 70%;
+}
+
+.getImage .images img {
+    width: 44%;
+    height: 350px;
+    margin: 2% 3%;
+}
+
+.getImage .images h1 {
+    font-size: 60px;
+    color: #bfa181;
+}
+
+.getImage .buttons {
+    /* border: 1px solid #bfa181; */
+    display: flex;
+    margin: 2% auto;
+    width: 40%;
+    padding: 2%;
+}
+
+.getImage .buttons button {
+    width: 30%;
+    height: 60px;
+    font-size: 16px;
+    background-color: rgb(12, 25, 37);
+    color: #bfa181;
+    border: 1px solid #bfa181;
+    font-weight: bolder;
+    border-radius: 10px;
+    /* margin: 2% 40%; */
+}
+
+.loader h1 {
+    font-size: 50px;
+    color: #bfa181;
+}
+
+.loader .spinner-border {
+    color: #bfa181;
+    margin-top: 1%;
+    height: 40px;
+    width: 40px;
+}
